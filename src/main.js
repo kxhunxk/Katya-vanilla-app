@@ -1,0 +1,11 @@
+import './js/api/api-service.js';
+import './js/features/exercises/exercises-list.js';
+import './js/features/exercises/filters.js';
+import './js/features/exercises/modal-exercise.js';
+import './js/features/exercises/modal-rating.js';
+import './js/features/exercises/search-form.js';
+import './js/features/favorites/favorites-page.js';
+import './js/features/bmi.js';
+import './js/features/common.js';
+import './js/features/header.js';
+import './js/features/hero.js';
