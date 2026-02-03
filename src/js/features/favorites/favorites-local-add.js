@@ -1,4 +1,4 @@
-import icons from '../img/sprite.svg';
+import icons from '../../../img/sprite.svg';
 
 const localFavorite = document.querySelector('.favorites__list');
 const buttonFavorite = document.getElementById('favoritesButton');
